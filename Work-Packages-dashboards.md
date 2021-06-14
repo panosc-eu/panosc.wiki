@@ -36,7 +36,7 @@ WP Leader: Tobias Richter
 | ILL   | S Caunt   | ✓ |  |  |  |  |  |  |  |  |
 | ESS   | T Richter | ✓ | ✓ | ✓ |  |  |  | ✓ | ✓ | ✓ |   
 | XFEL  | ?         | ✓ |  |  |  |  |  |  |  |  |
-| CERIC | ?         | ✓ |  |  |  |  |  |  |  |  |
+| CERIC | E. Coghetto. A. Olivo | ✓ | ✓ | No | No | No | No | ✓ | No | ✓ |
 | ELI   | L Schrettner| ✓ |  |  |  |  |  |  |  |  |
 | EGI   | ?         | ✓ |  |  |  |  |  |  |  |  |
 
