@@ -1,4 +1,10 @@
-1. Draft page to create WP dashboards, so it is easy to follow the WPs:
+To join mailing lists, please contact Jordi.
+
+To join the WP3 mailing list, just contact wp3-expands.eu-subscribe@desy.de
+
+To join ExPaNDS mailing lists: https://github.com/ExPaNDS-eu/ExPaNDS/wiki/Useful-links-and-first-steps#how-to-register-to-internal-mailing-lists
+
+
 
 ## WP2 : Data Policy & Stewardship
 WP Leader: Andy Gotz (ESRF)
