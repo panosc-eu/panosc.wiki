@@ -15,7 +15,7 @@ WP Leader: Andy Gotz (ESRF)
 | ILL   | E.Le Gall | ✓ | on hold  |  |  |  |  |   |  | |  | 
 | ESS   | J.Taylor | ✓ | in progress |  |  |  | https://scicat.ess.eu/ |   |  | |  | 
 | EuXFEL  | K.Wrona | ✓ | in progress |  |  |  | https://in.xfel.eu/metadata |   |  | |  | 
-| CERIC | D.Rocella | only partially | approved |  |  |  | https://vuo.elettra.trieste.it/pls/vuo/open_access_data_portal.show_search |   |  | |  | 
+| CERIC | D.Roccella | only partially | approved |  |  |  | https://vuo.elettra.trieste.it/pls/vuo/open_access_data_portal.show_search |   |  | |  | 
 | ELI   | T.Ivănoaica | no | in progress |  |  |  |  |   |  | |  | 
 
 Upcoming deliverables & milestones: 
