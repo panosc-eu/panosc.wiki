@@ -41,9 +41,9 @@ WP Leader: Tobias Richter
 | EGI   | ?         | ✓ |  |  |  |  |  |  |  |  |
 
 Upcoming deliverables & milestones: 
-* D3.2 Demonstrator implementation M28 (March 2021)  ✓
-* MS3.3 Catalog Integration Best Practices Meeting M30 (May 2021)
 * D3.3 Catalog Service M40 (March 2022)
+* D3.5 NeXus Metadata Mapping Schema and  Proposed New Definitions (May 2022)
+* D3.4 Implementation Report from Facilities (July 2022)
 
 ***
 ## WP4 : Data Analysis Services
