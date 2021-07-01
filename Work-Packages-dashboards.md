@@ -35,7 +35,7 @@ WP Leader: Tobias Richter
 | ESRF  | A de Maria | ✓ | Yes, ✓ or NO |  |  |  |  |  |  |  |
 | ILL   | S Caunt   | ✓ | ✓ | ✓ | ✓ |  |  | ✓ | ✓ | ✓ |
 | ESS   | T Richter | ✓ | ✓ | ✓ |  |  |  | ✓ | ✓ | ✓ |   
-| XFEL  | ?         | ✓ |  |  |  |  |  |  |  |  |
+| XFEL  | L Maia    | ✓ | ✓ | ✓ | ✓ |  |  | No | No |  |
 | CERIC | E. Coghetto. A. Olivo | ✓ | ✓ | No | No | No | No | ✓ | No | ✓ |
 | ELI   | L Schrettner| ✓ |No  |No  |No  |No  |No  |No  | No | ✓ |
 | EGI   | ?         | ✓ |  |  |  |  |  |  |  |  |
