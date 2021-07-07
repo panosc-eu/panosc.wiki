@@ -32,7 +32,7 @@ WP Leader: Tobias Richter
 
 | Partner | Correspondents | API defined | API end point | API serving live data | API Authentication | API in PaNOSC Portal | API registered in EOSC | OAI-PMH | OAI-PMH serving live data | OpenAIRE compatibility | 
 |------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |  ------ |
-| ESRF  | A de Maria | ✓ | ✓ | ✓ | ✓ |  | No |✓ | ✓ | ✓ |
+| ESRF  | A de Maria | ✓ | ✓ | ✓ | ✓ |  |  |✓ | ✓ | ✓(?) |
 | ILL   | S Caunt   | ✓ | ✓ | ✓ | ✓ |  |  | ✓ | ✓ | ✓ |
 | ESS   | T Richter | ✓ | ✓ | ✓ |  |  |  | ✓ | ✓ | ✓ |   
 | XFEL  | L Maia    | ✓ | ✓ | ✓ | ✓ |  |  | No | No |  |
