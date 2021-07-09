@@ -31,7 +31,7 @@ Upcoming deliverables & milestones:
 WP Leader: Tobias Richter
 
 | Partner | Correspondents | API end point | API serving live data | API Authentication | API in PaNOSC Portal | API registered in EOSC | OAI-PMH | OAI-PMH serving live data | OpenAIRE compatibility | 
-|------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |  ------ |
+|------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |  ------ |
 | ESRF  | A de Maria |  ✓ | ✓ | ✓ |  |  |✓ | ✓ | ✓(?) |
 | ILL   | S Caunt   |  ✓ | ✓ | ✓ |  |  | ✓ | ✓ | ✓ |
 | ESS   | T Richter |  ✓ | ✓ |  |  |  | ✓ | ✓ | ✓ |   
