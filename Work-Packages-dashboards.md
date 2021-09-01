@@ -87,15 +87,15 @@ Upcoming deliverables & milestones:
 ## WP5 : VIrtual Neutron and x-raY Laboratory (VINYL) 
 WP Leader: Carsten Fortmann-Grote (supported by Juncheng E)
 
-| Partner | Correspondent | Adopt OpenPMD | Adopt NeXus | integration in PaN Portal | OASYS is a remote service | COMSYL is a remote service | Dictionary of simulation Jupyter Notebooks | 
-|----------|--------|------- |------- | ------ |   ------ |   ------ |  ------ |
-| ESRF  | M. Sanchez-Rio             | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |
-| ILL   | Shervin Nourbakhsh             | ✓ |  |  |  |  |  |
-| ESS   | Mads Bertelsen             | ✓ |  |  |  |  |  |
-| XFEL  | C. Fortmann-Grote, Juncheng E | ✓ |  |  |  |  |
-| CERIC | Aljosa Haffner              | ✓ |  |  | ✓ |  |  |
-| ELI   | Mousumi Upadhyay Kahaly              | ✓ |  |  |  |  |  |
-| EGI   | NA              | NA | NA | NA  | NA | NA | NA |
+| Partner | Correspondent | Adopt OpenPMD | Adopt NeXus | integration in PaN Portal | OASYS is a remote service | COMSYL is a remote service | Collection of simulation Jupyter Notebooks / Oasys Workspacess | 
+|-------|-------------------------------|------- |---------- | ------ |   ------ |   ------ |  ------ |
+| ESRF  | M. Sanchez-Rio                | ✓      |           |        |          |          | ✓       |
+| ILL   | Shervin Nourbakhsh            | ✓      |  WIP      |        | NA       |  NA      | WIP     |    
+| ESS   | Mads Bertelsen                | ✓      |  WIP      |        | NA       |  NA      | WIP     | 
+| XFEL  | C. Fortmann-Grote, Juncheng E | ✓      |  WIP      |        | NA       |  NA      | WIP     |
+| CERIC | Aljosa Haffner                | ✓      |           |        | ✓        |          | ✓       |
+| ELI   | Mousumi Upadhyay Kahaly       | ✓      |  NA       |        | NA       |  NA      | WIP     |  
+| EGI   | NA                            | NA     |  NA       | NA     | NA       |  NA      | NA      |
 
 Upcoming deliverables & milestones: 
 https://github.com/PaNOSC-ViNYL/ViNYL-project/milestones
