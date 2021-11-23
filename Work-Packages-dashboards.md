@@ -111,7 +111,7 @@ WP Leader: Jean-François Perrin
 | ESRF  | JF Perrin      | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
 | ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
 | ESS   | ?              | ✓ |  |  |  |  |  |   |  | 
-| XFEL  | ?              | ✓ |  |  |  |  |  |   |  | 
+| XFEL  | Fabio Dall'Antonia  | ✓ |  |  |  |  |  |   |  | 
 | CERIC | ?              | ✓ |  |  |  |  |  |   |  | 
 | ELI   | Teodor Ivanoaica| ✓ |  |  |  |  |  |   |  | 
 | EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
