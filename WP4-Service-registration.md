@@ -1,3 +1,2 @@
-|  Service name    |  Prototype   | Production  |  URL     |  EOSC registration  |
-|                  |              |             |          |  ongoing    |
-|----              | --------- | --------- | --------- | ---------- |
+|  Service name    |  Prototype   | Production  |  URL     |  reg. ongoing  | reg. completed  |
+|----              | --------- | --------- | --------- | ---------- | --------- |
