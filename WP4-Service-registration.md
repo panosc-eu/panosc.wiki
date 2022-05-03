@@ -1,3 +1,5 @@
+# WP4 service registration in EOSC
+
 | Facility  |  Service         |  Prototype   | Production  |  URL     |  reg. ongoing  | reg. completed  |
 | --------- | ----             | --------- | --------- | --------- | ---------- | --------- |
 | EuXFEL    | Jupyter Hub      |           |    ✔︎      | https://max-jhub.desy.de  |     |     |
