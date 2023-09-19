@@ -83,6 +83,4 @@ This catalogue aims at compiling the workshops and events (co-)organised by PaNO
 | 2023/02/22 | Data analysis | [Technical meeting on VISA and hands-on session](https://indico.synchrotron-soleil.fr/event/53/) at SOLEIL
 | 2023/02/23 | Engagement | Topic-based webinar: Industry as data users
 | 2023/02/28 | Engagement | Grant update to the global lightsources.org community
-| 2023/08/25 | Engagement | ["Europe’s Photon and Neutron Open Science
-Cloud for Raw and Processed Data:
-Aims and Achievements to Date" at IUCr 2023](https://www.panosc.eu/wp-content/uploads/2023/09/PaNOSC_ExPaNDS_IUCr_2023.pdf) | [:movie_camera:](https://vimeo.com/862997399) 
+| 2023/08/25 | Engagement | ["Europe’s Photon and Neutron Open Science Cloud for Raw and Processed Data: Aims and Achievements to Date" at IUCr 2023](https://www.panosc.eu/wp-content/uploads/2023/09/PaNOSC_ExPaNDS_IUCr_2023.pdf) | [:movie_camera:](https://vimeo.com/862997399) 
